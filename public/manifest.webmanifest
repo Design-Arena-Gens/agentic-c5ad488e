@@ -1,0 +1,10 @@
+{
+  "name": "FitTrack",
+  "short_name": "FitTrack",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#1a8cff",
+  "description": "Track workouts, timers, and progress on mobile.",
+  "icons": []
+}
